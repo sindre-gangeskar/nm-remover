@@ -1,5 +1,5 @@
 [project]
-name = "node-remover"
+name = "nm-remover"
 version = "0.1.0"
 description = ""
 authors = [
